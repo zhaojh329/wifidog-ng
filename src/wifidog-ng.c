@@ -195,7 +195,7 @@ static const struct proc_ops proc_config_ops = {
 static ip_set_id_t wd_ip_set_get_byname(struct net *net, const char *name,
     struct ip_set **set)
 {
-#if LINUX_VERSION_CODE >= KERNEL_VERSION(6, 12, 0)
+#if LINUX_VERSION_CODE >= KERNEL_VERSION(6, 6, 134)
     struct {
         struct nlattr nla;
         char data[IPSET_MAXNAMELEN];
