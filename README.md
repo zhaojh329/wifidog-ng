@@ -101,7 +101,7 @@ The response of the auth server should be "token=xxxxxxx" or other.
 
     wget "http://lanip:2060/wifidog/ctl?op=kick&mac=0C:1D:AF:C4:DB:FC" -O /dev/null
 
-## Relaod config
+## Reload config
 
     wget "http://lanip:2060/wifidog/ctl?op=reload" -O /dev/null
 
